@@ -16,7 +16,7 @@
 
 ## Cloud Connectivity
 * AWSIot - MQTT
-
+* Any MQTT Broker
 
 ## Network Interfaces
 * Ethernet
