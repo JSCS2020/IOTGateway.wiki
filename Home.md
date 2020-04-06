@@ -9,7 +9,6 @@
 * MQTT Client  
 * SNMP agent and client library 
 
-Create Open source IOT Gateway. 
 ## SBCs Supported:
 * Toradex SOM
 * BeagleBone
