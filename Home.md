@@ -22,7 +22,9 @@
 * Ethernet
 * 4G via Onboard LTE module 
 * Wi-fi
+* 6LowPan 
 * LPWAN (NB-IOT)
+* Bluetooth
 
 
 ## Devices interface
@@ -30,6 +32,7 @@
 * RS232 Devices
 * RS485 Devices
 * Bluetooth Devices 
+* 6LowPan Devices
 * Direct connected AI, DI, DO.
 
   
